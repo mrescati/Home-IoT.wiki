@@ -1,2 +1,2 @@
 Welcome to the Home-IoT Demo showcase.
-![Harware](https://images.imgbox.com/32/19/uJoYDBSj_o.png)
+![Harware](![](http://trantor.elet.polimi.it/DOL/DOL20092010/F8/Anzaldi%20II%20settimana/originale.jpg))
