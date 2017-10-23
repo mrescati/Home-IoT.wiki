@@ -1,2 +1,2 @@
 Welcome to the Home-IoT Demo showcase.
-![Harware](![](http://trantor.elet.polimi.it/DOL/DOL20092010/F8/Anzaldi%20II%20settimana/originale.jpg))
+[Presentation video](https://www.dropbox.com/s/0nvklpclufy08v1/Project%201.avi?dl=0) of the hardware and the project is in the link.
