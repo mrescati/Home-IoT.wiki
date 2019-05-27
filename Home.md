@@ -1,6 +1,6 @@
 # Demo IoT installation.
 ## IoT Demo
-### **Step 1 **
+### Step 1 
 Prepare the compact camera st991. After the plug in to the power connection (see the Stv991 camera guide) one has to set up the camera from the USB cable on a Personal computer with the required software (more of that in the Guide for the Stv991 camera).
 
 ### Step 2
@@ -34,4 +34,8 @@ Probably all of them will need to be charged using the USB cable.
 
 ### Step 6
 Start the python script 
+
+´´´
 ~$ nohup python Client.py C0:82:3C:30:5B:4D F8:46:32:92:93:56
+
+´´´
