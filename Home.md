@@ -9,13 +9,14 @@ Start up the AWS instance (or any other Linux instance) and start the server pyt
 
 ### Step 3
 Boot up the Nvidia Jetson TX2.
-One must connect the Nvidia Jetson to the same wireless network the B2260 will be connected. A smartphone hotspot could do the job, the Jetson TX2 is not actually connected to the internet.
+One must connect the Nvidia Jetson to the same wireless network the B2260 will be connected. 
+A smartphone hotspot could do the job, the Jetson TX2 is never actually connected to the internet.
 Connect the Eth cable of the Stv991 to the Ethernet port present on the Jetson TX2.
-Run the following commands on a terminal session:
-`cd darknet`
-`python Fog.py`
+Run the following commands on a terminal session: <\br>
+`cd darknet` <\br>
+`python Fog.py` <\br>
 or
-`python Fog_Automotive.py`
+`python Fog_Automotive.py`<\br>
 
 ### Step 4
 Boot up the B2260 board.
