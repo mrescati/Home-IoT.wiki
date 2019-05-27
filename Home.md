@@ -1,9 +1,9 @@
-Demo IoT installation.
-IoT Demo
-# **Step 1 (for st991 compact camera)**
+#Demo IoT installation.
+##IoT Demo
+###**Step 1 (for st991 compact camera)**
 Prepare the compact camera st991. After the plug in to the power connection (see the Stv991 camera guide) one has to set up the camera from the USB cable on a Personal computer with the required software (more of that in the Guide for the Stv991 camera).
 
-Step 2
+###Step 2
 Start up the AWS instance (or any other Linux instance) and start the server python script as described in the document “AWS”
 ~$ python Server.py
 
