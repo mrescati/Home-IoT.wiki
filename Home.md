@@ -35,7 +35,6 @@ Probably all of them will need to be charged using the USB cable.
 ### Step 6
 Start the python script 
 
-´´´
+`
 ~$ nohup python Client.py C0:82:3C:30:5B:4D F8:46:32:92:93:56
-
-´´´
+`
