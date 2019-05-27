@@ -21,7 +21,7 @@ Run the following commands on a terminal session:
 
 or
 
-`python Fog_Automotive.py`<br\>
+`python Fog_Automotive.py`
 
 ### Step 4
 Boot up the B2260 board.
