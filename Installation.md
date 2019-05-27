@@ -26,9 +26,12 @@ or
 ### Step 4
 Boot up the B2260 board.
 Make sure the script are present on the memory on board and the system is connected to the internet (either wireless or wireline with an eth0 cable).
-Connect to the board using an ssh connection.
+Connect to the board using an ssh connection:
+
 `ssh IP-ADDRESS`
+
 Power-up the Bluetooth on the board. Eventually send the script folder
+
 `scp -r FOLDER name root@ip-address`
 
 ### Step 5
