@@ -13,10 +13,10 @@ One must connect the Nvidia Jetson to the same wireless network the B2260 will b
 A smartphone hotspot could do the job, the Jetson TX2 is never actually connected to the internet.
 Connect the Eth cable of the Stv991 to the Ethernet port present on the Jetson TX2.
 Run the following commands on a terminal session: <\br>
-`cd darknet` <\br>
-`python Fog.py` <\br>
+`cd darknet` <br\>
+`python Fog.py` <br\>
 or
-`python Fog_Automotive.py`<\br>
+`python Fog_Automotive.py`<br\>
 
 ### Step 4
 Boot up the B2260 board.
